@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.db
+*.sqlite
+*.xlsx
+*.png
+*.jpg
+
+# Large generated files
+data/processed/*.csv
